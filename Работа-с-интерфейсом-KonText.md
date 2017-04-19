@@ -39,7 +39,7 @@
 * Documents (документы)
 * Text types (типы текста) 
 
-**Collocations (коллокации) **
+**Collocations (коллокации)**  
 
 **View (просмотр)**
 * KWIC/Sentence (KWIC/предложение)
