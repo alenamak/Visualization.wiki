@@ -8,7 +8,7 @@
 
 **Query (запрос)**
 * New query (новый запрос)
-* Previous queries (предыдущие запросы)
+* Recent queries (предыдущие запросы)
 * Word list (список слов) 
 
 **Corpora (корпус)**
