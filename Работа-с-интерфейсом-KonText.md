@@ -42,7 +42,7 @@
 **Collocations (коллокации)**  
 
 **View (просмотр)**
-* KWIC/Sentence (KWIC/предложение)
+* KWIC/Sentence (ключевое слово в контексте/предложение)
 * Attributes, structures and metainformation (атрибуты, структура и мета-информация)
 * General concordance view options (общие варианты просмотра конкорданса)
 
